@@ -12,7 +12,7 @@ A Rain World mod that lets you tame vultures by feeding them.
 Give a dead creature to a wild vulture (pick it up and throw or drop it near the vulture). Each creature adds some trust, and once the trust is full, the creature becomes tamed.
 
 Not every food tames in one go:
-- Big lizards (green, red, train, purple) tame instantly.
+- Big lizards (green, red, train) tame instantly.
 - Small lizards (pink, blue, yellow, etc.) tame after several. The amount is adjustable in the mod options.
 - Scavengers, big needle worms and other creatures also work, each giving a different amount of trust.
 - King Vultures need twice as much food.
@@ -56,7 +56,7 @@ RU:
 Дайте дикому стервятнику мёртвое существо: подберите его и бросьте или положите рядом. Каждое существо добавляет немного доверия, а когда доверие заполнено, стервятник становится ручным.
 
 Не любая еда приручает с первого раза:
-- Большие ящерицы (зелёная, красная, поезд, фиолетовая) приручают сразу.
+- Большие ящерицы (зелёная, красная, поезд) приручают сразу.
 - Мелких ящериц (розовых, синих, жёлтых и т.д.) нужно несколько. Их число настраивается в опциях мода.
 - Мусорщики, большие лапшемухи и другие существа тоже подходят, каждое даёт разное количество доверия.
 - Королевскому стервятнику нужно вдвое больше еды.
