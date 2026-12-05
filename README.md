@@ -37,6 +37,10 @@ Language (English / Русский), instant taming, no trust loss when hit, tim
 
 ## Notes
 Tamed creatures are remembered while the game is running, but are not saved between game restarts yet.
+Known bugs: tamed Miros Birds may stand still without moving, and tamed Miros Vultures will constantly push you away.
+
+____________________________________________________________________________________________________________
+
 RU:
 # Friendly Vulture (Дружелюбный стервятник)
 
@@ -77,3 +81,4 @@ RU:
 
 ## Примечания
 Ручные существа помнятся, пока игра запущена, но пока не сохраняются между перезапусками игры.
+Так же есть баги с Стрижем то что он не двигается когда вы его приручили и просто стоит на месте, и с Стрижем стервятником то что он будет вас отталкивать постоянно
