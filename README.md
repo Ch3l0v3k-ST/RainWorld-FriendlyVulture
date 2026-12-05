@@ -32,7 +32,7 @@ Language (English / Русский), instant taming, no trust loss when hit, tim
 
 ## Installation
 1. Install BepInEx and Rain World Remix.
-2. Put the `FriendlyVulture` folder into `Rain World/mods/`.
+2. Put the `FriendlyVulture` folder into `Rain World\RainWorld_Data\StreamingAssets\mods`.
 3. Enable the mod in Remix.
 
 ## Notes
@@ -72,7 +72,7 @@ RU:
 
 ## Установка
 1. Установите BepInEx и Rain World Remix.
-2. Положите папку `FriendlyVulture` в `Rain World/mods/`.
+2. Положите папку `FriendlyVulture` в `Rain World\RainWorld_Data\StreamingAssets\mods`.
 3. Включите мод в Remix.
 
 ## Примечания
